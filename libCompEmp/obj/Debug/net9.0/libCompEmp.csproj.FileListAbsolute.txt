@@ -1,0 +1,12 @@
+C:\Users\Валерия\source\repos\libCompEmp\libCompEmp\bin\Debug\net9.0\libCompEmp.deps.json
+C:\Users\Валерия\source\repos\libCompEmp\libCompEmp\bin\Debug\net9.0\libCompEmp.dll
+C:\Users\Валерия\source\repos\libCompEmp\libCompEmp\bin\Debug\net9.0\libCompEmp.pdb
+C:\Users\Валерия\source\repos\libCompEmp\libCompEmp\obj\Debug\net9.0\libCompEmp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Валерия\source\repos\libCompEmp\libCompEmp\obj\Debug\net9.0\libCompEmp.AssemblyInfoInputs.cache
+C:\Users\Валерия\source\repos\libCompEmp\libCompEmp\obj\Debug\net9.0\libCompEmp.AssemblyInfo.cs
+C:\Users\Валерия\source\repos\libCompEmp\libCompEmp\obj\Debug\net9.0\libCompEmp.csproj.CoreCompileInputs.cache
+C:\Users\Валерия\source\repos\libCompEmp\libCompEmp\obj\Debug\net9.0\libCompEmp.dll
+C:\Users\Валерия\source\repos\libCompEmp\libCompEmp\obj\Debug\net9.0\refint\libCompEmp.dll
+C:\Users\Валерия\source\repos\libCompEmp\libCompEmp\obj\Debug\net9.0\libCompEmp.pdb
+C:\Users\Валерия\source\repos\libCompEmp\libCompEmp\obj\Debug\net9.0\ref\libCompEmp.dll
+C:\Users\Валерия\source\repos\libCompEmp\libCompEmp\obj\Debug\net9.0\libCompEmp.csproj.Up2Date
